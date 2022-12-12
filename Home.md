@@ -1,6 +1,7 @@
 Welcome to the EnumerationExtensionPublic wiki!
 
-[Video Demonstration](https://youtu.be/T9SEOSuFlrk)
+# Video Demonstration
+[Link](https://youtu.be/T9SEOSuFlrk)
 
 # Custom predicate
 * Create your Blueprint class from BaseSortPredicate
